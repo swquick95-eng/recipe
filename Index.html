@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Page</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+            background-color: #ffeb99;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #d4531a;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #ffd866;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #666;
+            margin-top: 30px;
+            font-size: 1.8em;
+            border-left: 4px solid #ffd866;
+            padding-left: 15px;
+        }
+        .recipe-image {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+        .recipe-image:hover {
+            transform: scale(1.02);
+        }
+        .recipe-intro {
+            text-align: center;
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .ingredients {
+            background-color: #fff9e6;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .ingredients ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .ingredients li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #ddd;
+        }
+        .ingredients li:last-child {
+            border-bottom: none;
+        }
+        .instructions {
+            background-color: #f9f9f9;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .instructions ol {
+            padding-left: 25px;
+        }
+        .instructions li {
+            margin-bottom: 15px;
+            padding-left: 10px;
+        }
+        .instructions em {
+            color: #d4531a;
+            font-style: normal;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hollandaise Sauce Recipe</h1>
+        <img src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&w=600" alt="Eggs Benedict with Hollandaise Sauce" class="recipe-image">
+        <div class="recipe-intro">
+            <p>All you'll need for this sauce are six ingredients.</p>
+        </div>
+        
+        <div class="ingredients">
+            <h2>Ingredients</h2>
+            <ul>
+                <li><strong>Egg Yolks:</strong> 3 eggs</li>
+                <li><strong>Lemon Juice:</strong> 1 tablespoon</li>
+                <li><strong>Dijon:</strong> 1 teaspoon</li>
+                <li><strong>Salt:</strong> 1/4 teaspoon</li>
+                <li><strong>Cayenne Pepper:</strong> just a pinch</li>
+                <li><strong>Butter:</strong> 1/2 cup of melted butter</li>
+            </ul>
+        </div>
+
+        <div class="instructions">
+            <h2>Hollandaise Sauce Instructions</h2>
+            <ol>
+                <li>Melt butter in a microwave for about 1 minute until hot.</li>
+                <li>Wisk egg yolks, lemon juice, dijon, salt and cayenne pepper together, then pour into high powered blender for 5 seconds</li>
+                <li>Slowly stream in the hot butter into the mixture as the blender is running.</li>
+                <li>Pour the sauce into a small bowl and drizzle over your meal!</li>
+            </ol>
+        </div>
+
+        <div class="instructions">
+            <h2>Perfect Poached Egg Instructions</h2>
+            <ol>
+                <li>Fill a medium pot with about 3 inches of water.</li>
+                <li>Add a splash of vinegar and bring the water to a gentle simmer (small bubbles, not a rolling boil).</li>
+                <li>Crack each egg into a small bowl or ramekin.</li>
+                <li>Create a gentle whirlpool in the water by stirring it with a spoon.</li>
+                <li>Carefully slide the egg from the bowl into the center of the whirlpool.</li>
+                <li>Cook for 3 minutes for a runny yolk, or 3-4 minutes for a firmer yolk.</li>
+                <li>Remove with a slotted spoon and place on a paper towel to drain excess water.</li>
+            </ol>
+            <p><em>Tip: For the best eggs benedict, place your poached egg on top of a toasted English muffin and ham, then drizzle with the freshly made hollandaise sauce!</em></p>
+        </div>
+    </div>
+</body>
+</html>
